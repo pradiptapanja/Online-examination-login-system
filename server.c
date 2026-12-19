@@ -20,8 +20,12 @@ typedef struct {
 
 static const Candidate CANDIDATES[] = {
     {"EXM202601", "exam123", "Aarav Sharma", "B.Sc. Computer Science - Paper IV", "90 Minutes"},
+
     {"EXM202602", "pass456", "Priya Patel", "B.Tech. Data Structures - Final", "120 Minutes"},
-    {"ADMIN01",   "admin26", "Dr. R. Verma", "Examination Controller Portal", "Administrative Access"}
+
+    {"EXM202603", "student789", "Rahul Verma", "BCA - Programming Fundamentals", "60 Minutes"},
+
+    {"EXM202604", "student321", "Ananya Singh", "B.Tech. Computer Science - Operating Systems", "90 Minutes"}
 };
 
 static const size_t CANDIDATE_COUNT = sizeof(CANDIDATES) / sizeof(CANDIDATES[0]);
