@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Examination Login Portal</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="institution-title">Online Examination Portal</span>
+      <span class="session-label">Academic Session 2026</span>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- Login View -->
+    <section id="login-view" class="card" aria-labelledby="login-heading">
+      <h1 id="login-heading">Candidate Sign In</h1>
+      <p class="subtitle">Enter your assigned Candidate ID and password to access your examination.</p>
+
+      <div id="status-message" class="alert" role="alert" hidden></div>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="examId">Candidate ID / Roll Number</label>
+          <input
+            type="text"
+            id="examId"
+            name="examId"
+            placeholder="e.g., EXM202601"
+            autocomplete="username"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="password-wrapper">
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter password"
+              autocomplete="current-password"
+              required
+            />
+            <button type="button" id="toggle-password" class="toggle-btn" aria-label="Show password">
+              Show
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" id="submit-btn" class="primary-btn">Proceed to Examination</button>
+      </form>
+    </section>
+
+    <!-- Authenticated Candidate View -->
+    <section id="portal-view" class="card" aria-labelledby="portal-heading" hidden>
+      <div class="status-badge">Verified Candidate</div>
+      <h1 id="portal-heading">Examination Briefing</h1>
+      <p class="subtitle">Confirm your details below before beginning the assessment.</p>
+
+      <dl class="details-list">
+        <div class="detail-row">
+          <dt>Candidate Name</dt>
+          <dd id="candidate-name"></dd>
+        </div>
+        <div class="detail-row">
+          <dt>Candidate ID</dt>
+          <dd id="candidate-id"></dd>
+        </div>
+        <div class="detail-row">
+          <dt>Assigned Paper</dt>
+          <dd id="candidate-course"></dd>
+        </div>
+        <div class="detail-row">
+          <dt>Time Allowed</dt>
+          <dd id="candidate-duration"></dd>
+        </div>
+      </dl>
+
+      <div class="actions">
+        <button type="button" id="start-btn" class="primary-btn">Start Examination</button>
+        <button type="button" id="logout-btn" class="secondary-btn">Sign Out</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Online Examination System. All activity is logged for verification.</p>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
