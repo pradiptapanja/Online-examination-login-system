@@ -52,9 +52,7 @@ Then open http://localhost:8080
 | `script.js` | Form handling and API call |
 | `Dockerfile` | Container build |
 
-## Note
 
-This is a learning project. Candidates are hardcoded and passwords are stored in plain text, so do not use it for real exams.
 
 
 Data Structures and Algorithms, CA 3 Mini Project, Haldia Institute of Technology
